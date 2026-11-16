@@ -1,0 +1,153 @@
+{
+ "domains": {
+  "163.com": {
+   "unique_certs": 3431,
+   "days_with_data": 1336,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "alibaba.com": {
+   "unique_certs": 1044,
+   "days_with_data": 304,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "aliyuncs.com": {
+   "unique_certs": 421,
+   "days_with_data": 222,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "amazon.com": {
+   "unique_certs": 5952,
+   "days_with_data": 1349,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "apple.com": {
+   "unique_certs": 2466,
+   "days_with_data": 1078,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "baidu.com": {
+   "unique_certs": 1939,
+   "days_with_data": 1063,
+   "makeup_median_daily": 3,
+   "ordinary_weekend_median_daily": 1.0,
+   "makeup_uplift": 3.0
+  },
+  "bytedance.com": {
+   "unique_certs": 664,
+   "days_with_data": 329,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "cloudflare.com": {
+   "unique_certs": 4978,
+   "days_with_data": 98,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "douyin.com": {
+   "unique_certs": 154,
+   "days_with_data": 72,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "github.com": {
+   "unique_certs": 765,
+   "days_with_data": 440,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "google.com": {
+   "unique_certs": 1152,
+   "days_with_data": 192,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "huawei.com": {
+   "unique_certs": 2007,
+   "days_with_data": 716,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "jd.com": {
+   "unique_certs": 1316,
+   "days_with_data": 504,
+   "makeup_median_daily": 1,
+   "ordinary_weekend_median_daily": 1,
+   "makeup_uplift": 1.0
+  },
+  "line.me": {
+   "unique_certs": 1374,
+   "days_with_data": 687,
+   "makeup_median_daily": 1,
+   "ordinary_weekend_median_daily": 1,
+   "makeup_uplift": 1.0
+  },
+  "microsoft.com": {
+   "unique_certs": 5827,
+   "days_with_data": 1455,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "netease.com": {
+   "unique_certs": 2621,
+   "days_with_data": 737,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "qq.com": {
+   "unique_certs": 2489,
+   "days_with_data": 1093,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "rakuten.co.jp": {
+   "unique_certs": 4147,
+   "days_with_data": 1070,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  },
+  "weixin.qq.com": {
+   "unique_certs": 788,
+   "days_with_data": 609,
+   "makeup_median_daily": 1,
+   "ordinary_weekend_median_daily": 1,
+   "makeup_uplift": 1.0
+  },
+  "xiaomi.com": {
+   "unique_certs": 2570,
+   "days_with_data": 1151,
+   "makeup_median_daily": 1.5,
+   "ordinary_weekend_median_daily": 1.0,
+   "makeup_uplift": 1.5
+  },
+  "yahoo.co.jp": {
+   "unique_certs": 4044,
+   "days_with_data": 1452,
+   "makeup_median_daily": null,
+   "ordinary_weekend_median_daily": null,
+   "makeup_uplift": null
+  }
+ },
+ "fetched_at": "2026-11-16T14:25:24.036442+00:00",
+ "binning": "not_before date as stored (no timezone shift)"
+}
