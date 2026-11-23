@@ -1,6 +1,6 @@
 # cert-fingerprint — results summary
 
-fetched_at: 2026-11-16T14:25:24.036442+00:00
+fetched_at: 2026-11-23T17:01:25.578924+00:00
 
 binning: not_before date as stored
 
@@ -24,6 +24,6 @@ binning: not_before date as stored
 | netease.com | 2621 | None | None | None |
 | qq.com | 2489 | None | None | None |
 | rakuten.co.jp | 4147 | None | None | None |
-| weixin.qq.com | 788 | 1 | 1 | 1.0 |
+| weixin.qq.com | 784 | 1 | 1 | 1.0 |
 | xiaomi.com | 2570 | 1.5 | 1.0 | 1.5 |
 | yahoo.co.jp | 4044 | None | None | None |

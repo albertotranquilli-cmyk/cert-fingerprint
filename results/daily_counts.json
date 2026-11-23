@@ -127,8 +127,8 @@
    "makeup_uplift": null
   },
   "weixin.qq.com": {
-   "unique_certs": 788,
-   "days_with_data": 609,
+   "unique_certs": 784,
+   "days_with_data": 606,
    "makeup_median_daily": 1,
    "ordinary_weekend_median_daily": 1,
    "makeup_uplift": 1.0
@@ -148,6 +148,6 @@
    "makeup_uplift": null
   }
  },
- "fetched_at": "2026-11-16T14:25:24.036442+00:00",
+ "fetched_at": "2026-11-23T17:01:25.578924+00:00",
  "binning": "not_before date as stored (no timezone shift)"
 }
