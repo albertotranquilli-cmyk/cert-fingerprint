@@ -43,8 +43,8 @@
    "makeup_uplift": 3.0
   },
   "bytedance.com": {
-   "unique_certs": 664,
-   "days_with_data": 329,
+   "unique_certs": 659,
+   "days_with_data": 327,
    "makeup_median_daily": null,
    "ordinary_weekend_median_daily": null,
    "makeup_uplift": null
@@ -127,8 +127,8 @@
    "makeup_uplift": null
   },
   "weixin.qq.com": {
-   "unique_certs": 784,
-   "days_with_data": 606,
+   "unique_certs": 788,
+   "days_with_data": 609,
    "makeup_median_daily": 1,
    "ordinary_weekend_median_daily": 1,
    "makeup_uplift": 1.0
@@ -148,6 +148,6 @@
    "makeup_uplift": null
   }
  },
- "fetched_at": "2026-11-23T17:01:25.578924+00:00",
+ "fetched_at": "2026-11-30T17:56:31.372108+00:00",
  "binning": "not_before date as stored (no timezone shift)"
 }

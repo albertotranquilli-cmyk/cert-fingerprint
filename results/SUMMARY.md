@@ -1,6 +1,6 @@
 # cert-fingerprint — results summary
 
-fetched_at: 2026-11-23T17:01:25.578924+00:00
+fetched_at: 2026-11-30T17:56:31.372108+00:00
 
 binning: not_before date as stored
 
@@ -12,7 +12,7 @@ binning: not_before date as stored
 | amazon.com | 5952 | None | None | None |
 | apple.com | 2466 | None | None | None |
 | baidu.com | 1939 | 3 | 1.0 | 3.0 |
-| bytedance.com | 664 | None | None | None |
+| bytedance.com | 659 | None | None | None |
 | cloudflare.com | 4978 | None | None | None |
 | douyin.com | 154 | None | None | None |
 | github.com | 765 | None | None | None |
@@ -24,6 +24,6 @@ binning: not_before date as stored
 | netease.com | 2621 | None | None | None |
 | qq.com | 2489 | None | None | None |
 | rakuten.co.jp | 4147 | None | None | None |
-| weixin.qq.com | 784 | 1 | 1 | 1.0 |
+| weixin.qq.com | 788 | 1 | 1 | 1.0 |
 | xiaomi.com | 2570 | 1.5 | 1.0 | 1.5 |
 | yahoo.co.jp | 4044 | None | None | None |
